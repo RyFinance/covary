@@ -1,6 +1,6 @@
-# Covary
+# ![Covary — Financial time series research. Ridges drawn from historical currency movements.](docs/banner.png)
 
-**Select a market feed or supply a table of prices. It searches for pairs whose relationship changes with a third event, freezes the candidates, then checks them on later data.**
+**Covary** searches financial time series for pairs whose relationship changes with a third event. Choose a market feed or supply a table of prices. Covary freezes the candidates and checks them against later data.
 
 Covary keeps the original Python module, service identifier, model cache and settings so existing installations can continue their research. The previous CLI name remains available as an alias.
 

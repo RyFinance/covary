@@ -1,0 +1,89 @@
+{
+  "title": "Federal Reserve H.10 · 13 currencies",
+  "source": "Board of Governors of the Federal Reserve System • New York noon buying rates",
+  "url": "https://www.federalreserve.gov/releases/h10/hist/",
+  "retrieved": "2026-12-27T00:48:21.689530+00:00",
+  "units": "USD per currency unit, with reciprocal quotes converted using 28-digit decimal arithmetic.",
+  "calendar": "2000–2025. Omit dates with no quotes across the panel. Individual ND entries remain missing.",
+  "sha256": "a4f788a9ce844826870de0712900d147b1d3d24d0ef859d98ae8e21ba3b65035",
+  "series": {
+    "AUD": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_al.htm",
+      "unit": "U.S. dollars per Australian dollar",
+      "inverted": false,
+      "sha256": "b5949d42419909c34fcc4b0cb4bc0ac5a522f07f9f48e0957e9912b942ad74c0"
+    },
+    "BRL": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_bz.htm",
+      "unit": "Brazilian reais per U.S. dollar",
+      "inverted": true,
+      "sha256": "b04a1334d36ee5337292d153b7a7610caa593fa34cccc1fe0c41e14d82e4d198"
+    },
+    "CAD": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ca.htm",
+      "unit": "Canadian dollars per U.S. dollar",
+      "inverted": true,
+      "sha256": "6d67cec5e180acdac212083b015e5a05e3d44af70f6161b034ba983632d4d12f"
+    },
+    "CHF": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_sz.htm",
+      "unit": "Swiss francs per U.S. dollar",
+      "inverted": true,
+      "sha256": "3368ab599ad097da7547fc70e7db54b272ecf39988edd60a0b3f25712241bc98"
+    },
+    "EUR": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+      "unit": "U.S. dollars per EU euro",
+      "inverted": false,
+      "sha256": "bdcbf9e665afc2be8d4df2da6b6e2a8f7fbf96dea1b9789e93e4131178a58b50"
+    },
+    "GBP": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_uk.htm",
+      "unit": "U.S. dollars per Great British Pound",
+      "inverted": false,
+      "sha256": "33c7e3e9bd4c3f67c1ae3a36bfef1cc84623e827f97616aaab1651b6fb32b1ee"
+    },
+    "JPY": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ja.htm",
+      "unit": "Japanese yen per U.S. dollar",
+      "inverted": true,
+      "sha256": "5cc20ac2473c225c39b51e721c6aba87272ebd473b8d1ebf1d5558927866333a"
+    },
+    "KRW": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_ko.htm",
+      "unit": "South Korean won per U.S. dollar",
+      "inverted": true,
+      "sha256": "c308d069e1ff8a7b075aad96aad13a76e4ca2e59896687028891202e6dbef0bf"
+    },
+    "MXN": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_mx.htm",
+      "unit": "Mexican pesos per U.S. dollar",
+      "inverted": true,
+      "sha256": "1900d8bf6525e878a3b4b3b2f239a3ea83b40ac2589575ab7d8913d0fb69c582"
+    },
+    "NOK": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_no.htm",
+      "unit": "Norwegian kroner per U.S. dollar",
+      "inverted": true,
+      "sha256": "26759e6efd9d3fbb591cf54fe12d52087d11034cef7c2935534572a73a557b20"
+    },
+    "NZD": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_nz.htm",
+      "unit": "U.S. dollars per New Zealand dollar",
+      "inverted": false,
+      "sha256": "2bccd3c26dc6c3181160588122d58f902f0930f73b55a41f7c2daa2691cb7432"
+    },
+    "SEK": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_sd.htm",
+      "unit": "Swedish kronor per U.S. dollar",
+      "inverted": true,
+      "sha256": "8524a94dc86483fe7a567bb1bd3ed0a8ac84e88a4cc27210b6b305d1d02337a6"
+    },
+    "ZAR": {
+      "url": "https://www.federalreserve.gov/releases/h10/hist/dat00_sf.htm",
+      "unit": "South African rands per U.S. dollar",
+      "inverted": true,
+      "sha256": "88475b7d680012bfdda4f8d1ea7a4fa8a63fb517239acd987dad5fd5cb80f4db"
+    }
+  }
+}

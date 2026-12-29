@@ -1,0 +1,167 @@
+{
+  "simulation": {
+    "iid": {
+      "panels": 100,
+      "submitted": 0,
+      "engine": 0,
+      "simple": 0,
+      "interval": [
+        0,
+        0.03699
+      ]
+    },
+    "persistent": {
+      "panels": 100,
+      "submitted": 7,
+      "engine": 0,
+      "simple": 1,
+      "interval": [
+        0,
+        0.03699
+      ]
+    },
+    "pair": {
+      "panels": 100,
+      "submitted": 0,
+      "engine": 0,
+      "simple": 5,
+      "interval": [
+        0,
+        0.03699
+      ]
+    },
+    "latent": {
+      "panels": 100,
+      "submitted": 100,
+      "engine": 100,
+      "simple": 92,
+      "interval": [
+        0.96301,
+        1
+      ]
+    },
+    "availability": {
+      "panels": 100,
+      "submitted": 100,
+      "engine": 95,
+      "simple": 95,
+      "interval": [
+        0.88825,
+        0.97846
+      ]
+    },
+    "weak": {
+      "panels": 100,
+      "submitted": 66,
+      "engine": 66,
+      "simple": 99,
+      "interval": [
+        0.56278,
+        0.74538
+      ]
+    },
+    "strong": {
+      "panels": 100,
+      "submitted": 100,
+      "engine": 100,
+      "simple": 100,
+      "interval": [
+        0.96301,
+        1
+      ]
+    },
+    "lagged": {
+      "panels": 100,
+      "submitted": 100,
+      "engine": 100,
+      "simple": 100,
+      "interval": [
+        0.96301,
+        1
+      ]
+    },
+    "disappears": {
+      "panels": 100,
+      "submitted": 100,
+      "engine": 1,
+      "simple": 1,
+      "interval": [
+        0.00177,
+        0.05449
+      ]
+    },
+    "reverses": {
+      "panels": 100,
+      "submitted": 100,
+      "engine": 0,
+      "simple": 0,
+      "interval": [
+        0,
+        0.03699
+      ]
+    },
+    "gaussian": {
+      "panels": 100,
+      "submitted": 64,
+      "engine": 54,
+      "simple": 84,
+      "interval": [
+        0.44265,
+        0.63439
+      ]
+    }
+  },
+  "industry": [
+    {
+      "title": "BusEq and Hlth under |Manuf| > 0.4400% (same row)",
+      "status": "not_replicated",
+      "reason": "The simultaneous interval does not establish the discovery direction."
+    },
+    {
+      "title": "Money and Other under |Shops| > 0.4200% (same row)",
+      "status": "insufficient",
+      "reason": "At least one time group has fewer than five observations in a cell."
+    },
+    {
+      "title": "Hlth and Manuf under |Money| > 0.3900% (same row)",
+      "status": "insufficient",
+      "reason": "At least one time group has fewer than five observations in a cell."
+    },
+    {
+      "title": "Hlth and NoDur under |Shops| > 0.4200% (same row)",
+      "status": "not_replicated",
+      "reason": "The simultaneous interval does not establish the discovery direction."
+    },
+    {
+      "title": "Manuf and Other under |Shops| > 0.4200% (same row)",
+      "status": "insufficient",
+      "reason": "At least one time group has fewer than five observations in a cell."
+    }
+  ],
+  "calibration": {
+    "iid": {
+      "n": 500,
+      "counts": [
+        23,
+        11,
+        0
+      ]
+    },
+    "persistent": {
+      "n": 500,
+      "counts": [
+        11,
+        7,
+        481
+      ]
+    },
+    "slow_switch": {
+      "n": 500,
+      "counts": [
+        275,
+        141,
+        0
+      ]
+    }
+  }
+}

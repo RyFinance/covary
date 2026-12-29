@@ -1,0 +1,36 @@
+[project]
+name = "triptych-discovery"
+version = "0.1.0"
+readme = "README.md"
+description = "Search financial time series for three-way interactions and replay them on later observations."
+requires-python = ">=3.11"
+dependencies = [
+    "exchange-calendars>=4.8,<5",
+    "mcp>=1.20,<2",
+    "numpy>=2.0,<3",
+    "pyside6-essentials>=6.8,<6.12",
+    "tzdata>=2024.1",
+]
+license = "MIT"
+
+[project.scripts]
+covary = "triptych.cli:main"
+triptych = "triptych.cli:main"
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["triptych*", "discovery_engine*", "verification*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+triptych = ["data/*.csv", "data/*.json", "*.html", "*.css", "*.js"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,9 @@
+# Evaluation commitments
+
+Before independent interpretation of the application lead's public replay, lock the decision function in verification/ as committed with this note. The lead has already run an initial historical diagnostic, and the discovery lead has described the prefix candidate. This is not a blind trial. Do not tune to the suffix. Count every submission, report the whole family and leave all near misses on the training side. A signed two-sided grouped t test with family-wise error budget 0.05, a contemporaneous peer direction and magnitude stress test and both half-period checks are fixed. No return prediction or profitability test is appropriate.
+
+## Simulation plan
+
+Use five series, 2,000 development and 2,000 later rows per panel, 100 independent seeds per world, with a fresh discovery call for each panel. Report counts including empty families, any selected, any diagnostic agreement, and exact planted target recovered and retained when applicable. Save every run. Estimate binomial uncertainty. Equal inputs for all searches.
+
+Include independent noise, persistent independent columns, a pair-only signal, a latent common state, availability selected by a joint state, stable weak and strong sign parity, lagged mixed sign/size, a disappearing relationship and a reversing relationship. Compare against unrestricted highest absolute standardized pooled log interaction over the same grammar, without filters, and a simple sign-pair search on its own pair recovery task. Apply the same later diagnostic to the unrestricted triple. Include a matched top-one comparison. Null agreement from an always-submit method is informative even if the engine never selects. Report censoring and confounding separately from true nulls. Results measure these generators, not general market validity.

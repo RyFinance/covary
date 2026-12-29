@@ -1,0 +1,6 @@
+include Covary.command
+include uv.lock
+recursive-include docs *.md *.png *.html
+recursive-include scripts *.py *.c
+recursive-include experiments *.py *.json *.jsonl
+recursive-include tests *.py

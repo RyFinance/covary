@@ -1,0 +1,19 @@
+# Fixed family and cost-aware allocation protocol
+
+Recorded after inspecting the earlier pilot summaries, before the following comparisons. This is a new exploratory research program. Preserve every original score and forward contract. No live orders or retirement suitability claims.
+
+## Prediction
+
+Use all C131–162 and the original target pairs, expression finalists, training and feedback boundaries. Compare the same forecast rows, including every failure. Decompose the incremental reduction in mean squared error into twice the alignment with the self-model residual less incremental forecast energy, normalized by self error. Estimate a nonnegative scale on the independent feedback slice only. Regress residual on the external contribution with no intercept, subtract one heteroskedasticity-robust standard error for shrinkage, and clip to [0,1]. Abstain for fewer than 32 valid observations. An abstention equals self and counts as a tie. Report active coverage separately. This reduces winner's curse in magnitude but cannot rescue an absent relationship.
+
+## Allocation
+
+On each of the eight daily US-listed target panels represented in the original annual registrations, fit independently on the first half. Use 63 sessions of past returns, quarterly equal weight as benchmark, plus equal-weight buy and hold. Evaluate long-only inverse volatility, relative trend, reversal, and defensive trend with cash at zero carry. Blend half with equal weight except the cash rule. Review every 21 or 63 sessions, with and without a 5% aggregate absolute weight-change band. Select on the lower of two training-half annualized mean log returns after modeled costs less twice annualized variance. Include all 16 development results. Never use the second half for selection. Start each evaluation from cash with a 63-session warmup. Execute one close late, charge drift-aware purchases, sales and final liquidation. Compare $100,000 at 5 and 20 bp per side, modeled spread and impact, and one further session of delay. A 1% bar participation cap invalidates the scenario. Record turnover, fee drag, drawdown, worst day, historical annualized return and 5% tail loss. No credit for unobserved distributions, cash interest or tax benefits. Results are price proxies.
+
+## Inference
+
+Freeze one new prospective family before the first future session using the same eight pre-existing annual baskets and dates. No ranking by past returns. Allow exactly three calibrated forecasts per basket and one allocation contrast versus quarterly equal weight. Retain empty, inactive, unavailable or failed slots at p=1. Close together once after the three-day grace period. Require first-seen data received before the next exchange close for use as a predictor. No interim scores. Apply Holm at 5% to the 32 two-sided grouped t(7) p-values, requiring a positive direction and positive means in both halves for a positive screen. Group forecasts by response day. Use net daily log return differences for allocation. Also disclose the separate economic screens. There is no rolling reset, and no family-wise guarantee across different programs or historical reports. The approximately independent Gaussian block assumption can fail. These are sensitivity results. Other live searches remain exploratory with their legacy screens.
+
+## Challenge
+
+Use seeds 98000–98063 in the clustered null and 98000–98015 for each of the linear, product, regime, volume and reversal worlds. Use groups of eight histories as families, reserve all eight allocation slots at p=1 for these forecast-only experiments. Compare the legacy screen at study index 166 and the new procedure on the same forecasts. Also simulate 2,000 complete null families with correlated Gaussian innovations and 2,000 with persistent daily innovations, with 240 observations each. Report family error frequencies and strong-plant recovery. Keep negative outcomes.

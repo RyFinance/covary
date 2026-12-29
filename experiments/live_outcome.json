@@ -1,0 +1,88 @@
+{
+  "forecast": "1de2012351bfa31edd4e5a3b43e85c340dd5fbe63fc5169cb56565cf34e92f86",
+  "kind": "local future observation",
+  "retrieved": "2026-12-27T03:11:02.102189+00:00",
+  "rows": [
+    {
+      "event": 1,
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.265225,
+        "decay 12": 0.29263998513541434,
+        "rolling 128": 0.25787353515625
+      },
+      "symbol": "BTC/USD"
+    },
+    {
+      "event": 0,
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.4489000000000001,
+        "decay 12": 0.3298362450108512,
+        "rolling 128": 0.3525390625
+      },
+      "symbol": "BTC/USD"
+    },
+    {
+      "event": 1,
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.245025,
+        "decay 12": 0.30004159818803694,
+        "rolling 128": 0.22711181640625
+      },
+      "symbol": "ETH/USD"
+    },
+    {
+      "event": 1,
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.1444,
+        "decay 12": 0.2162111103031335,
+        "rolling 128": 0.2197265625
+      },
+      "symbol": "ETH/USD"
+    },
+    {
+      "event": 1,
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.265225,
+        "decay 12": 0.37377527347088574,
+        "rolling 128": 0.299072265625
+      },
+      "symbol": "SOL/USD"
+    },
+    {
+      "event": 1,
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.20249999999999996,
+        "decay 12": 0.18059828282769713,
+        "rolling 128": 0.29058837890625
+      },
+      "symbol": "SOL/USD"
+    },
+    {
+      "event": 1,
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.275625,
+        "decay 12": 0.280818957616239,
+        "rolling 128": 0.31640625
+      },
+      "symbol": "XRP/USD"
+    },
+    {
+      "event": 1,
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24009999999999998,
+        "decay 12": 0.30636614285813035,
+        "rolling 128": 0.3525390625
+      },
+      "symbol": "XRP/USD"
+    }
+  ],
+  "target": "2026-12-27T03:05Z"
+}

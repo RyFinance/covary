@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Covary · $mode · $title</title>
+<style>$styles</style>
+</head>
+<body>
+<header>
+<div class="tools"><a href="#record">Run details</a>
+<button id="save" hidden>Export JSON <span aria-hidden="true">↓</span></button></div>
+</header>
+<main>
+<div class="strip"><b>$mode</b><span>$title</span><span>$dates</span><span>$summary</span></div>
+$nav
+$articles
+<section id="record">
+<h2>Run details</h2>
+<div class="pair">
+<div><h3>What was searched</h3>
+<p>Can a third event change the relationship between two others? Covary searches all pairs of current events with a third event from the same or previous period, using signs and move sizes.</p>
+<table>$flow</table>
+<p>Qualifying results are ranked, deduplicated and capped at five before replay. Only those submitted receive a later check.</p></div>
+<div><h3>How the check works</h3>
+<p><b>Search</b> &nbsp; $train<br><b>Replay</b> &nbsp; $test</p>
+<p>The search sees only the first block. A separate implementation checks the frozen definitions, skips the first $embargo later rows and resets lags at each group boundary.</p>
+$limitations</div>
+</div>
+<details id="source"><summary>Data source &amp; reproduction</summary>
+<p><b>$source</b><br>$convention</p>
+<p>$series</p>
+<p>Input in $units. The run retains the supplied calendar. There are $missing missing return cells and at most $gap calendar days between return rows. No fills.</p>
+<p>Keep the run folder together. Run <code>covary replay PATH_TO_FOLDER</code> to check its files and repeat the analysis. The JSON export contains results and metadata. It omits the original CSV.</p>
+<p class="mono">Input SHA-256 &nbsp; $sha<br>Frozen plan &nbsp; $plan_id<br>Covary $version · Python $python · NumPy $numpy</p></details>
+</section>
+</main>
+<footer>Research record <span>Diagnostic evidence only · No independent confirmation</span></footer>
+<script type="application/json" id="bundle">$payload</script>
+<script>$script</script>
+</body>
+</html>

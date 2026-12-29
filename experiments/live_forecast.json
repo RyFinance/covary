@@ -1,0 +1,93 @@
+{
+  "due": "2026-12-27T03:11Z",
+  "hashes": {
+    "closes.npy": "4bc76ea04c31a8acf06317247de5a26691b1ada8a74285c485c0f43ccacbd0d9",
+    "predictions.npz": "eed6383e28dc3877da616563cc45090b0d315b0bc7f8a8d0c0344a5b74841c94",
+    "request.json": "d40652e0dd4965334833a96f2281e8f80e5aa5dfaaa85748c43a4cd0a1d4b058"
+  },
+  "issued": "2026-12-27T02:57:59.551556+00:00",
+  "revision": "b65dbfd2bd25406babf520e5da5a13a5e94beca2",
+  "rows": [
+    {
+      "goal": "direction",
+      "probabilities": {
+        "Chronos-3": 0.485,
+        "decay 12": 0.45903790785729326,
+        "rolling 128": 0.4921875
+      },
+      "symbol": "BTC/USD",
+      "threshold": 0.0
+    },
+    {
+      "goal": "magnitude",
+      "probabilities": {
+        "Chronos-3": 0.67,
+        "decay 12": 0.5743137165442344,
+        "rolling 128": 0.59375
+      },
+      "symbol": "BTC/USD",
+      "threshold": 0.00036520623044522527
+    },
+    {
+      "goal": "direction",
+      "probabilities": {
+        "Chronos-3": 0.505,
+        "decay 12": 0.45223947003454423,
+        "rolling 128": 0.5234375
+      },
+      "symbol": "ETH/USD",
+      "threshold": 0.0
+    },
+    {
+      "goal": "magnitude",
+      "probabilities": {
+        "Chronos-3": 0.62,
+        "decay 12": 0.535014935397777,
+        "rolling 128": 0.53125
+      },
+      "symbol": "ETH/USD",
+      "threshold": 0.0004601395140219622
+    },
+    {
+      "goal": "direction",
+      "probabilities": {
+        "Chronos-3": 0.485,
+        "decay 12": 0.38862836713592464,
+        "rolling 128": 0.453125
+      },
+      "symbol": "SOL/USD",
+      "threshold": 0.0
+    },
+    {
+      "goal": "magnitude",
+      "probabilities": {
+        "Chronos-3": 0.55,
+        "decay 12": 0.5750314331298171,
+        "rolling 128": 0.4609375
+      },
+      "symbol": "SOL/USD",
+      "threshold": 0.0006637627151142023
+    },
+    {
+      "goal": "direction",
+      "probabilities": {
+        "Chronos-3": 0.475,
+        "decay 12": 0.47007646059432406,
+        "rolling 128": 0.4375
+      },
+      "symbol": "XRP/USD",
+      "threshold": 0.0
+    },
+    {
+      "goal": "magnitude",
+      "probabilities": {
+        "Chronos-3": 0.51,
+        "decay 12": 0.44649648342749404,
+        "rolling 128": 0.40625
+      },
+      "symbol": "XRP/USD",
+      "threshold": 0.0006587832338118549
+    }
+  ],
+  "target": "2026-12-27T03:05Z"
+}

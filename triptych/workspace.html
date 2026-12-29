@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Covary — Research terminal</title>
+    <link rel="stylesheet" href="/app.css" />
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#workspace">Workspace</a><a href="#runs">Run log</a
+        ><a href="#benchmarks">Benchmarks</a><a href="#method">Method</a>
+      </nav>
+      <div class="push local"><i></i>LOCAL</div>
+      <button class="primary" id="new"><span>＋</span> New run</button>
+    </header>
+    <main id="main"><div class="wait">Loading local runs…</div></main>
+    <dialog id="create" aria-labelledby="dialogtitle">
+      <form id="request">
+        <div class="row head">
+          <h2 id="dialogtitle">New run</h2>
+          <button type="button" class="close push" aria-label="Close">×</button>
+        </div>
+        <div class="pad">
+          <label
+            >Input<select id="inputType">
+              <option value="market">Market data</option>
+              <option value="upload">Local CSV</option>
+              <option value="demo">Federal Reserve H.10 · 13 currencies</option>
+              <option value="planted">Simulation · planted interaction</option>
+              <option value="reversal">
+                Simulation · reversing interaction
+              </option>
+              <option value="noise">Simulation · independent noise</option>
+            </select></label
+          >
+          <section id="market">
+            <label
+              >Provider<select id="provider">
+                <option value="lse">London Strategic Edge</option>
+                <option value="massive">Massive</option>
+              </select></label
+            >
+            <label>Universe<select id="universe"></select></label>
+            <div class="row fields">
+              <label
+                >Market<select id="asset">
+                  <option value="stocks">US stocks / ETFs</option>
+                  <option value="fx">FX</option>
+                  <option value="crypto">Crypto</option>
+                </select></label
+              >
+              <label
+                >Bars<select id="interval">
+                  <option value="1d">Daily</option>
+                  <option>1m</option>
+                  <option>5m</option>
+                  <option>15m</option>
+                </select></label
+              >
+              <label id="daysRow" hidden
+                >Calendar days<input id="days" type="number" min="1" disabled
+              /></label>
+              <label id="startRow"
+                >Start date<input type="date" id="start" min="1990-01-01"
+              /></label>
+            </div>
+            <label
+              >Symbols · 3–15<input
+                id="symbols"
+                spellcheck="false"
+                maxlength="280"
+            /></label>
+            <label class="row check"
+              ><input type="checkbox" id="daily" checked />Refresh daily while
+              Covary is running</label
+            >
+            <p id="feedHint"></p>
+          </section>
+          <section id="upload" hidden>
+            <label
+              >Data file<input id="file" type="file" accept=".csv,text/csv"
+            /></label>
+            <p>
+              UTF-8 CSV up to 32 MiB. First column
+              <code>date</code> (YYYY-MM-DD), then 3–15 series. Use at least 641
+              prices or 640 fractional return rows.
+              <a href="/example.csv" download>Example CSV ↓</a>
+            </p>
+            <div class="row fields">
+              <label
+                >Values<select id="units">
+                  <option value="prices">Prices</option>
+                  <option value="returns">Returns (0.01 = 1%)</option>
+                </select></label
+              ><label
+                >Provenance<select id="kind">
+                  <option value="historical">Historical</option>
+                  <option value="simulation">Simulation</option>
+                </select></label
+              >
+            </div>
+            <label
+              >Source / conventions<input
+                id="source"
+                maxlength="500"
+                placeholder="e.g. Adjusted closes, US sessions"
+            /></label>
+          </section>
+          <p id="scenario"></p>
+          <p>
+            Covary searches the first half, freezes the candidates, then
+            checks them on the second half. Records stay local. Market data
+            requests send symbols and dates to the selected provider.
+          </p>
+          <div id="error" role="alert"></div>
+        </div>
+        <div class="row head bottom">
+          <button type="button" class="close">Cancel</button
+          ><button class="primary push" id="submit">Start run →</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="info">
+      <div class="row head">
+        <h2 id="infoTitle"></h2>
+        <button class="close push" aria-label="Close">×</button>
+      </div>
+      <div id="infoText" class="pad"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>

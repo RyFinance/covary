@@ -1,0 +1,12 @@
+# Retirement research protocol
+
+Research only. No orders, personal advice or live suitability decisions. The earlier C131 study and its pricing weakness are known. No change to any previously sealed test.
+
+1. Reconcile NYU equity, ten-year Treasury and bill series against published cumulative wealth, allowing display rounding. Require consecutive complete annual observations with December CPI on both sides. Quarantine inconsistent rows without joining across a gap. At inspection the 2025 Treasury row failed this check. Use the continuous 1928–2024 segment for the initial report.
+2. Test every rolling 30- and 40-year period, with 3%, 4% and 5% starting annual spending maintained in US CPI purchasing power, before each year's return. Compare stock/bond weights of 40/60, 60/40 and 80/20, a 60/30/10 stock/bond/bill allocation and a linear 70% to 40% equity glide. Model 5 bp proportional turnover costs including entry, 10 bp annual expenses and a separate 100 bp expense stress. Use fully sheltered, 20% withdrawal tax and a stylized taxable scenario. Compare annual rebalancing with a five percentage point drift band. These are sensitivity inputs. Do not recommend a winning allocation.
+3. Reconstruct the C131 country basket on a separate daily feed from 2008 onward, verifying ex-date distributions against Massive. Resolve the two observed disagreements with issuer data. Use the already selected 63-session reversal rule and both passive controls. Compare the early, pre-training segment, the matched later period, and the full common period. Compare regular prices to those same prices with distributions reinvested. Include all rebalance phase shifts. No refitting. These windows deliberately overlap. None qualifies as a fresh prospective test.
+4. Accept real execution evidence only from a separately authenticated export tied to pre-existing instructions, with explicit partial and canceled orders. Keep independent review and custody attestations distinct. No fabricated external sign-off.
+
+## Additional tax sensitivity after first replay
+
+Freeze the original 360 scenarios. Add a taxable variant for the same 120 taxable combinations. Compare proportional withdrawal sales to withdrawing first from overweight assets in order of lower current modeled gain tax per dollar, then distributing any remaining sale proportionally. Retain both variants even where tax-aware sales do worse. No optimization on later prices.

@@ -1,0 +1,19 @@
+name: Research workflow
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: "3.12"
+      - run: uv run --locked pytest -q
+      - run: uv build
+      - run: uv run --locked covary demo -o runs/example
+      - run: uv run --locked covary replay runs/example

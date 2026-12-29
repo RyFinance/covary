@@ -1,0 +1,303 @@
+{
+  "snapshot_sha256": "a4f788a9ce844826870de0712900d147b1d3d24d0ef859d98ae8e21ba3b65035",
+  "replay": {
+    "version": "1.0",
+    "plan_id": "91e9343e149fa8f5cfbfd93545227e4839c14d24ce57f3053d347de65eceeb43",
+    "mode": "diagnostic",
+    "provenance": {
+      "kind": "historical",
+      "source": "Board of Governors of the Federal Reserve System \u2022 New York noon buying rates"
+    },
+    "family_number": null,
+    "alpha": 0.05,
+    "attempted": 10400,
+    "eligible": 10400,
+    "qualifying": 1,
+    "n_submitted": 1,
+    "verdicts": [
+      {
+        "id": "5042d0898db20f91d57a",
+        "effect": 1.329261224881657,
+        "pooled_effect": 1.3399403519845219,
+        "interval": [
+          0.5371540345285586,
+          2.1213684152347554
+        ],
+        "p_adjusted": 0.00540503464847733,
+        "p_raw": 0.00540503464847733,
+        "counts": [
+          595,
+          694,
+          197,
+          141,
+          231,
+          119,
+          554,
+          671
+        ],
+        "n_complete": 3202,
+        "flags": [],
+        "groups": [
+          {
+            "start": "2013-03-12",
+            "end": "2014-10-10",
+            "counts": [
+              97,
+              61,
+              30,
+              16,
+              38,
+              16,
+              82,
+              61
+            ],
+            "effect": 0.7070878413745438
+          },
+          {
+            "start": "2014-10-14",
+            "end": "2016-05-19",
+            "counts": [
+              73,
+              95,
+              27,
+              22,
+              30,
+              20,
+              55,
+              79
+            ],
+            "effect": 1.2191873351069464
+          },
+          {
+            "start": "2016-05-20",
+            "end": "2017-12-26",
+            "counts": [
+              66,
+              96,
+              19,
+              18,
+              23,
+              15,
+              67,
+              96
+            ],
+            "effect": 1.1985606018599224
+          },
+          {
+            "start": "2017-12-27",
+            "end": "2019-08-05",
+            "counts": [
+              75,
+              91,
+              26,
+              21,
+              22,
+              14,
+              72,
+              79
+            ],
+            "effect": 0.9328352334685595
+          },
+          {
+            "start": "2019-08-06",
+            "end": "2021-03-16",
+            "counts": [
+              71,
+              81,
+              12,
+              23,
+              18,
+              25,
+              65,
+              105
+            ],
+            "effect": -0.3446131161001893
+          },
+          {
+            "start": "2021-03-17",
+            "end": "2022-10-18",
+            "counts": [
+              65,
+              104,
+              26,
+              14,
+              36,
+              12,
+              69,
+              74
+            ],
+            "effect": 2.2111890014242648
+          },
+          {
+            "start": "2022-10-19",
+            "end": "2024-05-23",
+            "counts": [
+              67,
+              90,
+              30,
+              15,
+              30,
+              10,
+              62,
+              96
+            ],
+            "effect": 2.470836790568034
+          },
+          {
+            "start": "2024-05-24",
+            "end": "2025-12-31",
+            "counts": [
+              81,
+              76,
+              27,
+              12,
+              34,
+              7,
+              82,
+              81
+            ],
+            "effect": 2.239006111351175
+          }
+        ],
+        "proxy_strata": {
+          "direction_low": {
+            "counts": [
+              449,
+              615,
+              98,
+              73,
+              113,
+              45,
+              139,
+              78
+            ],
+            "effect": 0.9461947681635823
+          },
+          "direction_high": {
+            "counts": [
+              146,
+              79,
+              99,
+              68,
+              118,
+              74,
+              415,
+              593
+            ],
+            "effect": 0.582723927043423
+          },
+          "size_low": {
+            "counts": [
+              415,
+              283,
+              152,
+              99,
+              174,
+              84,
+              392,
+              303
+            ],
+            "effect": 0.5127547413116673
+          },
+          "size_high": {
+            "counts": [
+              180,
+              411,
+              45,
+              42,
+              57,
+              35,
+              162,
+              368
+            ],
+            "effect": 2.1933014535522557
+          }
+        },
+        "n_possible": 3202,
+        "missing_bounds": [
+          1.3399403519845166,
+          1.3399403519845237
+        ],
+        "standard_error": 0.33498226613363313,
+        "status": "consistent",
+        "reason": "Later observations agree under the grouped test. Diagnostic replay only."
+      }
+    ],
+    "fingerprint": "9592b6be171cbd9da3f0756517a87f82c7e7d656f70a805ca05e12938155296e",
+    "start": "2012-12-17",
+    "end": "2025-12-31",
+    "embargo": 57,
+    "limitations": [
+      "Replay can be repeated. No independent confirmation or error guarantee across replays.",
+      "Association among observed binary events only. No predictive, causal, economic or novelty claim.",
+      "Grouped inference assumes long, weakly dependent periods with approximately normal estimates and a common effect.",
+      "Market proxies cannot exclude latent factors, threshold artifacts, selection or changes in data availability."
+    ],
+    "method": "Eight chronological groups, two-sided t(7), Bonferroni across all submissions"
+  },
+  "odds_ratios": [
+    7.22212866008694,
+    27.579978414181586
+  ],
+  "post_hoc": {
+    "gaussian_prefix": {
+      "draws": 2000,
+      "mean": 1.003064878185299,
+      "quantiles_025_50_975": [
+        0.6252731864826698,
+        1.0078967094095588,
+        1.3631034159788533
+      ]
+    },
+    "gaussian_later_group_fits": {
+      "draws": 2000,
+      "mean": 1.02713868520894,
+      "quantiles_025_50_975": [
+        0.6969895932910681,
+        1.0301282592800507,
+        1.3718477369416093
+      ]
+    },
+    "basket": {
+      "same_rows": {
+        "counts": [
+          595,
+          694,
+          197,
+          141,
+          231,
+          119,
+          554,
+          671
+        ],
+        "effect": 1.3399403519845219
+      },
+      "basket_numeraire": {
+        "counts": [
+          640,
+          479,
+          286,
+          231,
+          326,
+          177,
+          597,
+          466
+        ],
+        "effect": 0.2856165118979579
+      },
+      "prefix_residuals": {
+        "counts": [
+          644,
+          459,
+          301,
+          224,
+          331,
+          181,
+          605,
+          457
+        ],
+        "effect": 0.27865290604487125
+      }
+    }
+  }
+}

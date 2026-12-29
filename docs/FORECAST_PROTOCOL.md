@@ -1,0 +1,37 @@
+# Forecast Lab · historical protocol 1
+
+The original interaction search asks whether two binary events are related differently under a third condition. It can use simultaneous observations. This separate lab asks whether information available through the close of a bar improves forecasts of later bars. It never changes the original searches, candidate rankings, or prospective ledger.
+
+## Frozen questions
+
+Every series is a target. At origin t, forecast whether the compounded return over t+1 through t+h is positive and separately whether its magnitude exceeds the median magnitude in the first training quarter. Use h of 1 and 3 observed rows. Within a horizon, origins are spaced h rows apart. A missing current or future target invalidates that example for all models. Intraday overnight returns remain missing. Daily horizons use observed rows and may span holidays. Price bars are labelled by their start, so data at t become available only after the close and publication of that bar.
+
+Compete the training event rate, a calendar and own-history model, one model adding each other series separately, a joint model adding all other series, and a model adding every pairwise product of signs to own history. This last family can predict a response to two inputs even when neither has an individual linear association. Each history includes latest sign and rolling means of signed and absolute returns over 1, 3 and 12 bars. Calendar terms use weekly harmonics and, for intraday, two UTC clock harmonics. Missing trailing features use the training mean. Fit a ridge linear probability model on standardized features clipped to ±5, with an unpenalized intercept and fixed penalty 0.04 times sample size. Clip probabilities to [0,1]. A coefficient describes the fit and cannot establish a mechanism.
+
+Split the panel at its midpoint. Fit expanding windows within the first half and rank by equal-weight mean Brier loss on the second, third and fourth quarters of that half. A training label must finish before each validation window begins. Refit on the prefix, freeze all scores and the selected, rate and history models. Permit the rate to win. Open the second half only after freezing. Rebuild history there, skipping the integer square root of its length before scoring. Models remain fixed while their inputs update.
+
+## Evaluation
+
+Compare paired squared probability errors. Positive gain means less loss. Report the mean of eight chronological groups of whole UTC dates. Require at least ten complete paired outcomes per group, both classes and measurable variance for a gain claim. Use a two-sided t interval with seven degrees of freedom and a Bonferroni adjustment over two comparisons per target, goal and horizon, including abstentions. A history win must beat rate. A cross-series win must beat rate and own history. Otherwise preserve the uncertainty or loss. The intervals require approximately normal, weakly dependent group estimates with a stable common mean. Short histories can be uninformative. No correction covers additional runs or protocol changes.
+
+## Challenges fixed before reviewing the new model scores
+
+- Simulate independent noise, contemporaneous common variation, a lagged linear driver, an exclusive-or sign interaction, lagged cross-asset volatility, own volatility persistence and a reversal at the midpoint. Run 100 trials per scenario with four assets and 3,200 rows. Measure selection and later gains at the planted target versus the simple benchmarks. Retain off-target gains and losses.
+- Use London Strategic Edge BTC, ETH, SOL and XRP USD five-minute closes from 1 October through 24 December 2026. Use the same settings for the eight prior intraday panels. Existing panels have already been inspected for associations and are historical diagnostics.
+- Compare the downloaded Chronos-3 Base checkpoint on up to 1,024 uniformly spaced later origins. Jointly forecast all returns one step ahead with 128 bars of history, once per origin. Disable cross-learning across origins. Convert quantiles to event probabilities and compare Brier losses on exactly the same observations against rate, history and the prefix-selected option. This is a separate challenger. No retroactive substitution or promotion after seeing results.
+
+Method references include [rolling forecast origins](https://otexts.com/fpptr/tscv.html), [proper scoring rules](https://sites.stat.washington.edu/people/raftery/Research/PDF/Gneiting2007jasa.pdf), [multiscale volatility](https://statmath.wu.ac.at/~hauser/LVs/FinEtricsQF/References/Corsi2009JFinEtrics_LMmodelRealizedVola.pdf), [nonlinear interactions in empirical asset pricing](https://www.nber.org/papers/w25398) and [Chronos-3 Base](https://huggingface.co/amazon/chronos-3-base). These motivate comparisons. None establish forecasting skill for these data.
+
+## Additional stress test after the crypto comparison
+
+Chronos beat the frozen linear models for BTC magnitude while direction got worse. A plausible explanation is adaptation to a change in unconditional volatility. As a post hoc diagnostic, compare with the empirical fraction of positive returns or above-threshold moves in the last 128 observed row slots, and with a geometrically weighted fraction over those same slots with half-life 12 bars. Both include the just-closed bar, ignore missing returns, use only the target, and fall back to the frozen training rate for a wholly missing window. Compare on the identical Chronos origins, display both regardless of outcome and report paired group differences. These are descriptive, outside the original family, and cannot upgrade or independently replicate the original result.
+
+## One future observation per request
+
+Separate from replay, allow operator-initiated logging for a saved crypto panel. Record all series together and retain failures. Use the last 129 fully closed prices after a one-minute publication buffer. Given the 128 returns through bar t, use Chronos to forecast the single close-to-close return in bar t+3. The intervening two bars provide time to publish the record before the target opens. Use the original one-bar thresholds, plus both rolling controls on the identical history. Log an issue timestamp before the target bar starts, verify that the saved file exists before that start, and decline late or incomplete runs. Score at the first requested retrieval after bar close plus the buffer. Preserve forecasts, realized values and paired errors. This is an operational demonstration without statistical claims. Local storage, clock and provider are trusted. Independent external custody would be necessary for confirmation.
+
+## Additional model falsification checks
+
+The 700 prefix-model trials do not test the pretrained checkpoint. Separately evaluate that checkpoint on all seven simulated scenarios with a fresh common seed 987654 and 128 evenly spaced later origins per scenario. Reuse the one-bar thresholds, scoring and prefix competition. Inspect all targets, goals and outcomes, not just C. These small runs are diagnostics of gross failure modes, with limited power and no cross-scenario error guarantee. Perturb every other sample in a batch and verify the first prediction remains unchanged.
+
+For the nine historical panels, also multiply each within-panel adjusted p by nine as a conservative sensitivity check on the interpretation. This is post hoc. It cannot supply external confirmation or account for all model choices, prior inspections or regimes.

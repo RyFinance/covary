@@ -1,0 +1,798 @@
+{
+  "kind": "simulation",
+  "max_diff": 0.0,
+  "revision": "b65dbfd2bd25406babf520e5da5a13a5e94beca2",
+  "rows": [
+    {
+      "case": "noise",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25023281249999996,
+        "history": 0.24698867796350416,
+        "rate": 0.24903373211779095,
+        "selected": 0.24903373211779095
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "noise",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24850078124999997,
+        "history": 0.2506055427494145,
+        "rate": 0.24953010434230122,
+        "selected": 0.24953010434230122
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "noise",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.251153125,
+        "history": 0.24801072569685145,
+        "rate": 0.24962277996508137,
+        "selected": 0.24962277996508137
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "noise",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25310625,
+        "history": 0.24387823826317184,
+        "rate": 0.2485412251970332,
+        "selected": 0.2485412251970332
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "noise",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2522484375,
+        "history": 0.24680695339575465,
+        "rate": 0.2501457234792618,
+        "selected": 0.2501457234792618
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "noise",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24675546874999998,
+        "history": 0.2504654191812412,
+        "rate": 0.24733696460440222,
+        "selected": 0.24733696460440222
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "noise",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2526,
+        "history": 0.25523314129425323,
+        "rate": 0.2500051425345578,
+        "selected": 0.2500051425345578
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "noise",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25360000000000005,
+        "history": 0.2556681726610319,
+        "rate": 0.25227492223192194,
+        "selected": 0.25227492223192194
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "common",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.24909531249999997,
+        "history": 0.2478256521162405,
+        "rate": 0.24945228493046584,
+        "selected": 0.24945228493046584
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "common",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.2512546875,
+        "history": 0.25389895586701994,
+        "rate": 0.2533968289378016,
+        "selected": 0.2533968289378016
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "common",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25371718749999994,
+        "history": 0.24805312640740915,
+        "rate": 0.24945686829459945,
+        "selected": 0.24945686829459945
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "common",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24846875000000002,
+        "history": 0.25066833208413614,
+        "rate": 0.2502805538297662,
+        "selected": 0.2502805538297662
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "common",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25295625,
+        "history": 0.2506881132850125,
+        "rate": 0.24948811767126186,
+        "selected": 0.24948811767126186
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "common",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.250953125,
+        "history": 0.25676951447689395,
+        "rate": 0.24875173605611076,
+        "selected": 0.24875173605611076
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "common",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25342031249999997,
+        "history": 0.25488517976714997,
+        "rate": 0.2501338586773081,
+        "selected": 0.2501338586773081
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "common",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24728203124999998,
+        "history": 0.2478205322409039,
+        "rate": 0.25000009777843485,
+        "selected": 0.25000009777843485
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "lead",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2510546875,
+        "history": 0.24698867796350416,
+        "rate": 0.24903373211779095,
+        "selected": 0.24903373211779095
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "lead",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24779999999999996,
+        "history": 0.2506055427494145,
+        "rate": 0.24953010434230122,
+        "selected": 0.24953010434230122
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "lead",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25137968749999995,
+        "history": 0.24801072569685145,
+        "rate": 0.24962277996508137,
+        "selected": 0.24962277996508137
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "lead",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.252946875,
+        "history": 0.24387823826317184,
+        "rate": 0.2485412251970332,
+        "selected": 0.2485412251970332
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "lead",
+      "choice": "lead · A",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2531265625,
+        "history": 0.25169658690016844,
+        "rate": 0.24961295934353123,
+        "selected": 0.2084498679656716
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "lead",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.2473984375,
+        "history": 0.24619088274873077,
+        "rate": 0.25005197534927437,
+        "selected": 0.25005197534927437
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "lead",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2522140625,
+        "history": 0.25523314129425323,
+        "rate": 0.2500051425345578,
+        "selected": 0.2500051425345578
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "lead",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25375859375,
+        "history": 0.2556681726610319,
+        "rate": 0.25227492223192194,
+        "selected": 0.25227492223192194
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "xor",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2511375,
+        "history": 0.24698867796350416,
+        "rate": 0.24903373211779095,
+        "selected": 0.24903373211779095
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "xor",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24881953124999998,
+        "history": 0.2506055427494145,
+        "rate": 0.24953010434230122,
+        "selected": 0.24953010434230122
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "xor",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25153125,
+        "history": 0.24801072569685145,
+        "rate": 0.24962277996508137,
+        "selected": 0.24962277996508137
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "xor",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25362890625,
+        "history": 0.24387823826317184,
+        "rate": 0.2485412251970332,
+        "selected": 0.2485412251970332
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "xor",
+      "choice": "interactions",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.251534375,
+        "history": 0.25354508409875454,
+        "rate": 0.2500079200532227,
+        "selected": 0.18243789198074645
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "xor",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.249540625,
+        "history": 0.24332443093317638,
+        "rate": 0.25021599256258115,
+        "selected": 0.25021599256258115
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "xor",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2524359375,
+        "history": 0.25523314129425323,
+        "rate": 0.2500051425345578,
+        "selected": 0.2500051425345578
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "xor",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.2540921875,
+        "history": 0.2556681726610319,
+        "rate": 0.25227492223192194,
+        "selected": 0.25227492223192194
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "spillover",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25102031249999995,
+        "history": 0.24698867796350416,
+        "rate": 0.24903373211779095,
+        "selected": 0.24903373211779095
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "spillover",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24862656249999998,
+        "history": 0.2506055427494145,
+        "rate": 0.24953010434230122,
+        "selected": 0.24953010434230122
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "spillover",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2511515625,
+        "history": 0.24801072569685145,
+        "rate": 0.24962277996508137,
+        "selected": 0.24962277996508137
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "spillover",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25424609375000007,
+        "history": 0.24387823826317184,
+        "rate": 0.2485412251970332,
+        "selected": 0.2485412251970332
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "spillover",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2513546875,
+        "history": 0.24928452006694723,
+        "rate": 0.2501457234792618,
+        "selected": 0.2501457234792618
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "spillover",
+      "choice": "lead · A",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25685625,
+        "history": 0.2514039527904646,
+        "rate": 0.2481459986522221,
+        "selected": 0.20021977323255974
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "spillover",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.253503125,
+        "history": 0.25523314129425323,
+        "rate": 0.2500051425345578,
+        "selected": 0.2500051425345578
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "spillover",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.2542390625,
+        "history": 0.2556681726610319,
+        "rate": 0.25227492223192194,
+        "selected": 0.25227492223192194
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "persistence",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25122500000000003,
+        "history": 0.24698867796350416,
+        "rate": 0.24903373211779095,
+        "selected": 0.24903373211779095
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "persistence",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24821171874999998,
+        "history": 0.2506055427494145,
+        "rate": 0.24953010434230122,
+        "selected": 0.24953010434230122
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "persistence",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.24867343749999998,
+        "history": 0.24801072569685145,
+        "rate": 0.24962277996508137,
+        "selected": 0.24962277996508137
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "persistence",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25310390625,
+        "history": 0.24387823826317184,
+        "rate": 0.2485412251970332,
+        "selected": 0.2485412251970332
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "persistence",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25424531249999993,
+        "history": 0.2499660396379056,
+        "rate": 0.2501457234792618,
+        "selected": 0.2501457234792618
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "persistence",
+      "choice": "history",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24554140625,
+        "history": 0.21289752953652813,
+        "rate": 0.24507493384799997,
+        "selected": 0.21289752953652813
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "persistence",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.253125,
+        "history": 0.25523314129425323,
+        "rate": 0.2500051425345578,
+        "selected": 0.2500051425345578
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "persistence",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25484375000000004,
+        "history": 0.2556681726610319,
+        "rate": 0.25227492223192194,
+        "selected": 0.25227492223192194
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "reversal",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.251475,
+        "history": 0.24698867796350416,
+        "rate": 0.24903373211779095,
+        "selected": 0.24903373211779095
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "reversal",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.24864609374999996,
+        "history": 0.2506055427494145,
+        "rate": 0.24953010434230122,
+        "selected": 0.24953010434230122
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "A"
+    },
+    {
+      "case": "reversal",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.25092499999999995,
+        "history": 0.24801072569685145,
+        "rate": 0.24962277996508137,
+        "selected": 0.24962277996508137
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "reversal",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25304140625000004,
+        "history": 0.24387823826317184,
+        "rate": 0.2485412251970332,
+        "selected": 0.2485412251970332
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "B"
+    },
+    {
+      "case": "reversal",
+      "choice": "lead · A",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.248790625,
+        "history": 0.2506574336136176,
+        "rate": 0.2505266163166394,
+        "selected": 0.3510647678225466
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "reversal",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25106171875,
+        "history": 0.252691187182457,
+        "rate": 0.2495389594018072,
+        "selected": 0.2495389594018072
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "C"
+    },
+    {
+      "case": "reversal",
+      "choice": "rate",
+      "goal": "direction",
+      "loss": {
+        "Chronos-3": 0.2532953125,
+        "history": 0.25523314129425323,
+        "rate": 0.2500051425345578,
+        "selected": 0.2500051425345578
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    },
+    {
+      "case": "reversal",
+      "choice": "rate",
+      "goal": "magnitude",
+      "loss": {
+        "Chronos-3": 0.25435859375000003,
+        "history": 0.2556681726610319,
+        "rate": 0.25227492223192194,
+        "selected": 0.25227492223192194
+      },
+      "n": 128,
+      "status": "insufficient",
+      "target": "D"
+    }
+  ],
+  "runtime": {
+    "chronos": "3.0.0",
+    "device": "mps",
+    "torch": "2.12.0",
+    "transformers": "5.12.1"
+  },
+  "seed": 987654
+}

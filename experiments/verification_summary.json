@@ -1,0 +1,575 @@
+{
+  "iid": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 0,
+      "pair_AB": 7,
+      "engine_agrees": 0,
+      "first_agrees": 0,
+      "baseline_agrees": 0
+    },
+    "engine_verdicts": {},
+    "wilson95": {
+      "engine_selected": [
+        0,
+        0.03699
+      ],
+      "pair_AB": [
+        0.03432,
+        0.1375
+      ],
+      "engine_agrees": [
+        0,
+        0.03699
+      ],
+      "first_agrees": [
+        0,
+        0.03699
+      ],
+      "baseline_agrees": [
+        0,
+        0.03699
+      ]
+    }
+  },
+  "persistent": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 7,
+      "pair_AB": 12,
+      "engine_agrees": 0,
+      "first_agrees": 0,
+      "baseline_agrees": 1
+    },
+    "engine_verdicts": {
+      "not_replicated": 6,
+      "insufficient": 1
+    },
+    "wilson95": {
+      "engine_selected": [
+        0.03432,
+        0.1375
+      ],
+      "pair_AB": [
+        0.06999,
+        0.19812
+      ],
+      "engine_agrees": [
+        0,
+        0.03699
+      ],
+      "first_agrees": [
+        0,
+        0.03699
+      ],
+      "baseline_agrees": [
+        0.00177,
+        0.05449
+      ]
+    }
+  },
+  "pair": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 0,
+      "pair_AB": 100,
+      "engine_agrees": 0,
+      "first_agrees": 0,
+      "baseline_agrees": 5
+    },
+    "engine_verdicts": {},
+    "wilson95": {
+      "engine_selected": [
+        0,
+        0.03699
+      ],
+      "pair_AB": [
+        0.96301,
+        1
+      ],
+      "engine_agrees": [
+        0,
+        0.03699
+      ],
+      "first_agrees": [
+        0,
+        0.03699
+      ],
+      "baseline_agrees": [
+        0.02154,
+        0.11175
+      ]
+    }
+  },
+  "latent": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 100,
+      "pair_AB": 11,
+      "engine_agrees": 100,
+      "first_agrees": 92,
+      "baseline_agrees": 92
+    },
+    "engine_verdicts": {
+      "consistent": 451,
+      "insufficient": 18,
+      "not_replicated": 9,
+      "fragile": 13
+    },
+    "wilson95": {
+      "engine_selected": [
+        0.96301,
+        1
+      ],
+      "pair_AB": [
+        0.06254,
+        0.18631
+      ],
+      "engine_agrees": [
+        0.96301,
+        1
+      ],
+      "first_agrees": [
+        0.85002,
+        0.95891
+      ],
+      "baseline_agrees": [
+        0.85002,
+        0.95891
+      ]
+    }
+  },
+  "availability": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 100,
+      "pair_AB": 8,
+      "engine_agrees": 95,
+      "engine_target": 100,
+      "engine_target_agrees": 95,
+      "first_agrees": 95,
+      "first_target": 100,
+      "first_target_agrees": 95,
+      "baseline_agrees": 95,
+      "baseline_target": 100,
+      "baseline_target_agrees": 95
+    },
+    "engine_verdicts": {
+      "consistent": 95,
+      "insufficient": 5
+    },
+    "wilson95": {
+      "engine_selected": [
+        0.96301,
+        1
+      ],
+      "pair_AB": [
+        0.04109,
+        0.14998
+      ],
+      "engine_agrees": [
+        0.88825,
+        0.97846
+      ],
+      "engine_target": [
+        0.96301,
+        1
+      ],
+      "engine_target_agrees": [
+        0.88825,
+        0.97846
+      ],
+      "first_agrees": [
+        0.88825,
+        0.97846
+      ],
+      "first_target": [
+        0.96301,
+        1
+      ],
+      "first_target_agrees": [
+        0.88825,
+        0.97846
+      ],
+      "baseline_agrees": [
+        0.88825,
+        0.97846
+      ],
+      "baseline_target": [
+        0.96301,
+        1
+      ],
+      "baseline_target_agrees": [
+        0.88825,
+        0.97846
+      ]
+    }
+  },
+  "weak": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 66,
+      "pair_AB": 10,
+      "engine_agrees": 66,
+      "engine_target": 66,
+      "engine_target_agrees": 66,
+      "first_agrees": 66,
+      "first_target": 66,
+      "first_target_agrees": 66,
+      "baseline_agrees": 99,
+      "baseline_target": 99,
+      "baseline_target_agrees": 99
+    },
+    "engine_verdicts": {
+      "consistent": 66
+    },
+    "wilson95": {
+      "engine_selected": [
+        0.56278,
+        0.74538
+      ],
+      "pair_AB": [
+        0.05523,
+        0.17437
+      ],
+      "engine_agrees": [
+        0.56278,
+        0.74538
+      ],
+      "engine_target": [
+        0.56278,
+        0.74538
+      ],
+      "engine_target_agrees": [
+        0.56278,
+        0.74538
+      ],
+      "first_agrees": [
+        0.56278,
+        0.74538
+      ],
+      "first_target": [
+        0.56278,
+        0.74538
+      ],
+      "first_target_agrees": [
+        0.56278,
+        0.74538
+      ],
+      "baseline_agrees": [
+        0.94551,
+        0.99823
+      ],
+      "baseline_target": [
+        0.94551,
+        0.99823
+      ],
+      "baseline_target_agrees": [
+        0.94551,
+        0.99823
+      ]
+    }
+  },
+  "strong": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 100,
+      "pair_AB": 8,
+      "engine_agrees": 100,
+      "engine_target": 100,
+      "engine_target_agrees": 100,
+      "first_agrees": 100,
+      "first_target": 100,
+      "first_target_agrees": 100,
+      "baseline_agrees": 100,
+      "baseline_target": 100,
+      "baseline_target_agrees": 100
+    },
+    "engine_verdicts": {
+      "consistent": 100,
+      "not_replicated": 1
+    },
+    "wilson95": {
+      "engine_selected": [
+        0.96301,
+        1
+      ],
+      "pair_AB": [
+        0.04109,
+        0.14998
+      ],
+      "engine_agrees": [
+        0.96301,
+        1
+      ],
+      "engine_target": [
+        0.96301,
+        1
+      ],
+      "engine_target_agrees": [
+        0.96301,
+        1
+      ],
+      "first_agrees": [
+        0.96301,
+        1
+      ],
+      "first_target": [
+        0.96301,
+        1
+      ],
+      "first_target_agrees": [
+        0.96301,
+        1
+      ],
+      "baseline_agrees": [
+        0.96301,
+        1
+      ],
+      "baseline_target": [
+        0.96301,
+        1
+      ],
+      "baseline_target_agrees": [
+        0.96301,
+        1
+      ]
+    }
+  },
+  "lagged": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 100,
+      "pair_AB": 6,
+      "engine_agrees": 100,
+      "engine_target": 100,
+      "engine_target_agrees": 100,
+      "first_agrees": 100,
+      "first_target": 100,
+      "first_target_agrees": 100,
+      "baseline_agrees": 100,
+      "baseline_target": 100,
+      "baseline_target_agrees": 100
+    },
+    "engine_verdicts": {
+      "consistent": 100,
+      "not_replicated": 1
+    },
+    "wilson95": {
+      "engine_selected": [
+        0.96301,
+        1
+      ],
+      "pair_AB": [
+        0.02779,
+        0.12477
+      ],
+      "engine_agrees": [
+        0.96301,
+        1
+      ],
+      "engine_target": [
+        0.96301,
+        1
+      ],
+      "engine_target_agrees": [
+        0.96301,
+        1
+      ],
+      "first_agrees": [
+        0.96301,
+        1
+      ],
+      "first_target": [
+        0.96301,
+        1
+      ],
+      "first_target_agrees": [
+        0.96301,
+        1
+      ],
+      "baseline_agrees": [
+        0.96301,
+        1
+      ],
+      "baseline_target": [
+        0.96301,
+        1
+      ],
+      "baseline_target_agrees": [
+        0.96301,
+        1
+      ]
+    }
+  },
+  "disappears": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 100,
+      "pair_AB": 14,
+      "engine_agrees": 1,
+      "engine_target": 100,
+      "engine_target_agrees": 1,
+      "first_agrees": 1,
+      "first_target": 100,
+      "first_target_agrees": 1,
+      "baseline_agrees": 1,
+      "baseline_target": 100,
+      "baseline_target_agrees": 1
+    },
+    "engine_verdicts": {
+      "not_replicated": 98,
+      "consistent": 1,
+      "fragile": 1
+    },
+    "wilson95": {
+      "engine_selected": [
+        0.96301,
+        1
+      ],
+      "pair_AB": [
+        0.08526,
+        0.22137
+      ],
+      "engine_agrees": [
+        0.00177,
+        0.05449
+      ],
+      "engine_target": [
+        0.96301,
+        1
+      ],
+      "engine_target_agrees": [
+        0.00177,
+        0.05449
+      ],
+      "first_agrees": [
+        0.00177,
+        0.05449
+      ],
+      "first_target": [
+        0.96301,
+        1
+      ],
+      "first_target_agrees": [
+        0.00177,
+        0.05449
+      ],
+      "baseline_agrees": [
+        0.00177,
+        0.05449
+      ],
+      "baseline_target": [
+        0.96301,
+        1
+      ],
+      "baseline_target_agrees": [
+        0.00177,
+        0.05449
+      ]
+    }
+  },
+  "reverses": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 100,
+      "pair_AB": 3,
+      "engine_agrees": 0,
+      "engine_target": 100,
+      "engine_target_agrees": 0,
+      "first_agrees": 0,
+      "first_target": 100,
+      "first_target_agrees": 0,
+      "baseline_agrees": 0,
+      "baseline_target": 100,
+      "baseline_target_agrees": 0
+    },
+    "engine_verdicts": {
+      "not_replicated": 100
+    },
+    "wilson95": {
+      "engine_selected": [
+        0.96301,
+        1
+      ],
+      "pair_AB": [
+        0.01025,
+        0.08452
+      ],
+      "engine_agrees": [
+        0,
+        0.03699
+      ],
+      "engine_target": [
+        0.96301,
+        1
+      ],
+      "engine_target_agrees": [
+        0,
+        0.03699
+      ],
+      "first_agrees": [
+        0,
+        0.03699
+      ],
+      "first_target": [
+        0.96301,
+        1
+      ],
+      "first_target_agrees": [
+        0,
+        0.03699
+      ],
+      "baseline_agrees": [
+        0,
+        0.03699
+      ],
+      "baseline_target": [
+        0.96301,
+        1
+      ],
+      "baseline_target_agrees": [
+        0,
+        0.03699
+      ]
+    }
+  },
+  "gaussian": {
+    "panels": 100,
+    "counts": {
+      "engine_selected": 64,
+      "pair_AB": 11,
+      "engine_agrees": 54,
+      "first_agrees": 51,
+      "baseline_agrees": 84
+    },
+    "engine_verdicts": {
+      "consistent": 78,
+      "insufficient": 4,
+      "fragile": 5,
+      "not_replicated": 13
+    },
+    "wilson95": {
+      "engine_selected": [
+        0.54235,
+        0.72729
+      ],
+      "pair_AB": [
+        0.06254,
+        0.18631
+      ],
+      "engine_agrees": [
+        0.44265,
+        0.63439
+      ],
+      "first_agrees": [
+        0.41348,
+        0.60578
+      ],
+      "baseline_agrees": [
+        0.7558,
+        0.89905
+      ]
+    }
+  }
+}
